@@ -1,118 +1,102 @@
+# FLA Events
+
 <p align="center">
   <img src="public/logo-sm.png" alt="FLA Events" width="80" height="80" />
-  <h1 align="center">FLA Events</h1>
-  <p align="center">
-    <strong>Florida's Premier Event Discovery Platform</strong><br/>
-    Discover concerts, festivals, sports, arts & more across the Sunshine State
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js" alt="Next.js" />
-    <img src="https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwind-css" alt="Tailwind" />
-    <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?logo=prisma" alt="Prisma" />
-    <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
-  </p>
 </p>
 
----
+A site for finding concerts, festivals, sports, arts, food, and nightlife across Florida.
 
-## 🌴 What is FLA Events?
+Live at [flaevents.com](https://www.flaevents.com).
 
-FLA Events is a modern, full-stack event discovery platform built for Florida. It aggregates events from across the state — concerts, sports, festivals, arts & theatre, food events, nightlife, and more — into one beautiful, fast, mobile-first experience.
+## Features
 
-Live at **[flaevents.com](https://www.flaevents.com)**
+### Event discovery
 
----
-
-## ✨ Features
-
-### 🔍 Smart Event Discovery
-Browse **180+ events** across Florida. Filter by category, region, date, and price.
+Browse events across Florida. Filter by category, region, date, and price.
 
 <img src="screenshots/home.png" width="250" />
 
-### 🗺️ Interactive Map
-Explore events on an interactive map — tap markers for details, filter by region.
+### Interactive map
+
+Explore events on a map. Tap a marker for details, or filter by region.
 
 <img src="screenshots/map.png" width="250" />
 
-### 🎭 Rich Event Details
-Every event includes venue info, pricing, directions, share & save, and direct ticket links.
+### Event details
+
+Every event includes venue info, pricing, directions, share and save, and ticket links.
 
 <img src="screenshots/event-detail.png" width="250" />
 
-### 🎯 Category Filtering
+### Category filtering
+
 One-tap filters for Music, Sports, Arts, Food, Nightlife, Festivals, Film, Family, and Car Shows.
 
 <img src="screenshots/music-filter.png" width="250" />
 
-### 📱 Mobile-First + Dark Mode
-Built mobile-first with dark/light theme support, smooth scrolling, and swipe gestures.
+### Mobile layout and themes
 
-### 🤖 Automated Event Scraping
-Events are automatically scraped and updated daily via Vercel Cron Jobs — no manual data entry.
+Built for phones first, with dark and light themes, scrolling, and swipe gestures.
 
-### 💰 Sponsorship System
-Built-in sponsorship platform for event organizers to promote their events.
+### Automated event updates
 
-### 🔐 Full Authentication
+Events are scraped and updated daily via Vercel Cron Jobs.
+
+### Sponsorship
+
+A built-in sponsorship path for event organizers who want to promote an event.
+
+### Authentication
+
 NextAuth.js with Google OAuth, magic links, and profile management.
 
----
+## Getting started
 
-## 🛠️ Tech Stack
+Copy `.env.example` to a local env file and fill in the values it lists, including `GOOGLE_API_KEY`, `GOOGLE_CSE_ID`, and `DATABASE_URL`. Do not commit that file.
+
+```
+npm install
+npx prisma generate
+npm run dev
+```
+
+The app runs on port 3000.
+
+## Tech stack
 
 | Layer | Technology |
 |-------|-----------|
-| **Framework** | Next.js 16 (App Router) |
-| **Language** | TypeScript 5 |
-| **Styling** | Tailwind CSS 4 + shadcn/ui |
-| **Database** | PostgreSQL via Prisma ORM |
-| **Auth** | NextAuth.js |
-| **Maps** | Leaflet |
-| **Animations** | Framer Motion |
-| **State** | Zustand + TanStack Query |
-| **Hosting** | Vercel |
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript 5 |
+| Styling | Tailwind CSS 4 + shadcn/ui |
+| Database | PostgreSQL via Prisma ORM |
+| Auth | NextAuth.js |
+| Maps | Leaflet |
+| Animations | Framer Motion |
+| State | Zustand + TanStack Query |
+| Hosting | Vercel |
 
----
-
-## 🌍 Regions
+## Regions
 
 | Region | Coverage |
 |--------|----------|
-| **SoFlo** | Miami, Fort Lauderdale, West Palm Beach |
-| **Central Florida** | Orlando, Daytona Beach, Space Coast |
-| **Tampa Bay** | Tampa, St. Petersburg, Clearwater, Sarasota |
-| **SWFL** | Naples, Fort Myers, Cape Coral |
-| **North Florida** | Jacksonville, Gainesville, St. Augustine |
-| **Panhandle** | Pensacola, Tallahassee, Panama City |
+| SoFlo | Miami, Fort Lauderdale, West Palm Beach |
+| Central Florida | Orlando, Daytona Beach, Space Coast |
+| Tampa Bay | Tampa, St. Petersburg, Clearwater, Sarasota |
+| SWFL | Naples, Fort Myers, Cape Coral |
+| North Florida | Jacksonville, Gainesville, St. Augustine |
+| Panhandle | Pensacola, Tallahassee, Panama City |
 
----
+Events are listed across these six regions and eight categories, and are scraped and cleaned up daily.
 
-## 📊 Scale
+## License
 
-- **180+** live events at any time
-- **6** Florida regions
-- **8** event categories
-- Daily automated scraping & cleanup
-- Sub-second page loads via Vercel Edge
+MIT License. See [LICENSE](LICENSE) for details.
 
----
+## Contributing
 
-## 📄 License
+See [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
-MIT License — see [LICENSE](LICENSE) for details.
+## Author
 
----
-
-## 👤 Author
-
-**Beckett Hoefling**
-- GitHub: [@beckettech](https://github.com/beckettech)
-- Website: [bek-tech.com](https://www.bek-tech.com)
-
----
-
-<p align="center">
-  Built with ❤️ in Florida 🌴☀️
-</p>
+[BEK Tech](https://github.com/beckettech) · [bek-tech.com](https://www.bek-tech.com)
