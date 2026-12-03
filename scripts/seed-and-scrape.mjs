@@ -1,17 +1,10 @@
-/**
- * seed-and-scrape.mjs
- * Run with: node scripts/seed-and-scrape.mjs
- *
- * 1. Seeds categories + regions if empty
- * 2. Runs Google CSE queries for Florida events (next 4 months)
- * 3. Upserts all results into the SQLite database
- */
-
 import { PrismaClient } from '@prisma/client'
 
 process.env.DATABASE_URL = 'file:./db/custom.db'
-process.env.GOOGLE_CSE_ID = process.env.GOOGLE_CSE_ID || '43556eecf1b69406c'
-process.env.GOOGLE_API_KEY = process.env.GOOGLE_API_KEY || 'AIzaSyDKAq8xov0pGiyr-EgX32m7Y1mjDKWLjbI'
+if (!process.env.GOOGLE_API_KEY || !process.env.GOOGLE_CSE_ID) {
+  console.error('Set GOOGLE_API_KEY and GOOGLE_CSE_ID (see .env.example)')
+  process.exit(1)
+}
 
 const db = new PrismaClient()
 
